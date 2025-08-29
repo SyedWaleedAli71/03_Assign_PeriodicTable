@@ -1,0 +1,25 @@
+    * {
+        margin: 0%;
+    }
+    
+    body {
+        display: flex;
+        justify-content: center;
+        /* Horizontal center */
+        align-items: center;
+        /* Vertical center */
+        height: 100vh;
+        /* Full screen height */
+        background: radial-gradient(circle, #43cea2, #185a9d);
+        /* background: linear-gradient(45deg, #bd8995, #cf7666, #68c2aa, #99f2c8); */
+    }
+    
+    .main>table {
+        /* background-color: #185a9d; */
+        box-shadow: 4px 7px 20px rgb(0, 0, 0);
+    }
+    
+    .main>center>h1 {
+        text-shadow: 2px 5px 12px black;
+        text-decoration: underline;
+    }
